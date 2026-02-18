@@ -1,6 +1,6 @@
 @extends('layout')
 
-@section("title", "Le Home")
+@section("title", "Home")
 
 @section("content")
 

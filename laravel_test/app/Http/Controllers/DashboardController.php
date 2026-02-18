@@ -14,4 +14,8 @@ class DashboardController extends Controller
     public function inventory(){
         return view('inventory');
     }
+
+        public function booking(){
+        return view('booking');
+    }
 }
